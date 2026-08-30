@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "title": "Predicted miPEP205–GSK-3β complex | EPS 2026 Vienna",
+    "version": "1",
+    "timestamp": "2026-08-30T20:44:56.045840+00:00"
+  },
+  "root": {
+    "kind": "root",
+    "children": [
+      {
+        "kind": "download",
+        "params": {
+          "url": "https://raw.githubusercontent.com/francescotammaro6-glitch/miPEP205-GSK3B/refs/heads/main/miPEP205_GSK3B_complex.pdb"
+        },
+        "children": [
+          {
+            "kind": "parse",
+            "params": {
+              "format": "pdb"
+            },
+            "children": [
+              {
+                "kind": "structure",
+                "params": {
+                  "type": "model"
+                },
+                "children": [
+                  {
+                    "kind": "component",
+                    "params": {
+                      "selector": "all"
+                    },
+                    "children": [
+                      {
+                        "kind": "focus",
+                        "params": {
+                          "direction": [
+                            0,
+                            0,
+                            -1
+                          ],
+                          "up": [
+                            0,
+                            1,
+                            0
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "component",
+                    "params": {
+                      "selector": {
+                        "auth_asym_id": "A"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "representation",
+                        "params": {
+                          "type": "cartoon",
+                          "size_factor": 0.9
+                        },
+                        "children": [
+                          {
+                            "kind": "color",
+                            "params": {
+                              "color": "#7895A8"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "tooltip",
+                        "params": {
+                          "text": "GSK-3β"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "component",
+                    "params": {
+                      "selector": {
+                        "auth_asym_id": "B"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "representation",
+                        "params": {
+                          "type": "cartoon",
+                          "size_factor": 1.25
+                        },
+                        "children": [
+                          {
+                            "kind": "color",
+                            "params": {
+                              "color": "#E64A8A"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "tooltip",
+                        "params": {
+                          "text": "miPEP205"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "component",
+                    "params": {
+                      "selector": [
+                        {
+                          "auth_asym_id": "A",
+                          "auth_seq_id": 122
+                        },
+                        {
+                          "auth_asym_id": "A",
+                          "auth_seq_id": 127
+                        },
+                        {
+                          "auth_asym_id": "A",
+                          "auth_seq_id": 185
+                        },
+                        {
+                          "auth_asym_id": "A",
+                          "auth_seq_id": 254
+                        }
+                      ]
+                    },
+                    "children": [
+                      {
+                        "kind": "representation",
+                        "params": {
+                          "type": "ball_and_stick",
+                          "size_factor": 0.7,
+                          "ignore_hydrogens": true
+                        },
+                        "children": [
+                          {
+                            "kind": "color",
+                            "params": {
+                              "color": "#F59E0B"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "tooltip",
+                        "params": {
+                          "text": "Highlighted GSK-3β residues: Lys122, Tyr127, Gln185, Gln254"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "component",
+                    "params": {
+                      "selector": [
+                        {
+                          "auth_asym_id": "B",
+                          "auth_seq_id": 24
+                        },
+                        {
+                          "auth_asym_id": "B",
+                          "auth_seq_id": 25
+                        },
+                        {
+                          "auth_asym_id": "B",
+                          "auth_seq_id": 29
+                        },
+                        {
+                          "auth_asym_id": "B",
+                          "auth_seq_id": 42
+                        },
+                        {
+                          "auth_asym_id": "B",
+                          "auth_seq_id": 46
+                        }
+                      ]
+                    },
+                    "children": [
+                      {
+                        "kind": "representation",
+                        "params": {
+                          "type": "ball_and_stick",
+                          "size_factor": 0.65,
+                          "ignore_hydrogens": true
+                        },
+                        "children": [
+                          {
+                            "kind": "color",
+                            "params": {
+                              "color": "#14B8A6"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "tooltip",
+                        "params": {
+                          "text": "Highlighted miPEP205 residues: Val24, Gly25, Arg29, Ser42, Glu46"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "canvas",
+        "params": {
+          "background_color": "#FFFFFF"
+        }
+      }
+    ]
+  }
+}
